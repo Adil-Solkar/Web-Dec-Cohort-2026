@@ -1,0 +1,37 @@
+*,
+*::before,
+*::after { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #333;
+  color: #fff;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+table {
+  width: 50%;
+  border-collapse: collapse; /* Removes gaps between borders */
+  font-family: sans-serif;
+}
+
+th, td {
+  border: 1px solid #ddd;   /* Light gray borders */
+  padding: 12px;            /* Internal cell spacing */
+  text-align: left;         /* Horizontal alignment */
+}
+
+th {
+  font-weight: bold;
+}
+
+
+
+
